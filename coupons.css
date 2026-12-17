@@ -1,0 +1,74 @@
+.coupons-section {
+    padding: 100px 20px;
+    background: rgba(8, 8, 12, 0.8);
+    text-align: center;
+}
+
+.coupons-tag {
+    color: #D8B77C;
+    letter-spacing: 5px;
+    font-size: 11px;
+}
+
+.coupons-section h2 {
+    color: #D8B77C;
+    font-family: Georgia, serif;
+    font-size: 42px;
+    margin: 20px 0;
+}
+
+.coupons-subtitle {
+    color: #e8d9c8;
+    margin-bottom: 45px;
+}
+
+.coupons-grid {
+    max-width: 950px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.coupon-card {
+    padding: 30px 20px;
+    background: linear-gradient(145deg, #240D18, #101015);
+    border: 1px dashed #D8B77C;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.coupon-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(216, 183, 124, 0.15);
+}
+
+.coupon-card span {
+    color: #D8B77C;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.coupon-card h3 {
+    color: #fff0dc;
+    font-family: Georgia, serif;
+    margin: 18px 0 12px;
+}
+
+.coupon-card p {
+    color: #c9b9a6;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+    .coupons-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .coupons-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,94 @@
+.hug-section {
+    padding: 100px 20px;
+    background: rgba(8, 8, 12, 0.8);
+    text-align: center;
+}
+
+.hug-card {
+    max-width: 650px;
+    margin: auto;
+    padding: 50px 25px;
+    border: 1px solid #D8B77C;
+    border-radius: 25px;
+    background: linear-gradient(145deg, #240D18, #08080C);
+    box-shadow: 0 0 30px rgba(216, 183, 124, 0.15);
+}
+
+.hug-tag {
+    color: #D8B77C;
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+.hug-card h2 {
+    color: #D8B77C;
+    font-family: Georgia, serif;
+    font-size: 35px;
+    margin: 20px 0;
+}
+
+.hug-subtitle {
+    color: #e8d9c8;
+    line-height: 1.8;
+}
+
+.hug-animation {
+    position: relative;
+    margin: 35px auto;
+    width: 150px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hug-emoji {
+    font-size: 85px;
+    display: inline-block;
+}
+
+.hug-heart {
+    position: absolute;
+    top: 0;
+    right: 5px;
+    color: #D8B77C;
+    font-size: 35px;
+    opacity: 0;
+}
+
+.hug-animation.active .hug-emoji {
+    animation: hugMotion 1s ease;
+}
+
+.hug-animation.active .hug-heart {
+    animation: heartPop 1.5s ease;
+}
+
+@keyframes hugMotion {
+    0% { transform: scale(1); }
+    40% { transform: scale(1.3); }
+    70% { transform: scale(0.95); }
+    100% { transform: scale(1); }
+}
+
+@keyframes heartPop {
+    0% { opacity: 0; transform: scale(0); }
+    50% { opacity: 1; transform: scale(1.4); }
+    100% { opacity: 0; transform: scale(1); }
+}
+
+.hug-btn {
+    background: #D8B77C;
+    color: #240D18;
+    border: none;
+    border-radius: 30px;
+    padding: 14px 28px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#hugMessage {
+    color: #fff0dc;
+    margin-top: 25px;
+    font-family: Georgia, serif;
+}

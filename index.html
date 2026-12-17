@@ -1,0 +1,1105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>To Infinity, With You ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="reasons.css">
+<link rel="stylesheet" href="memory.css">
+<link rel="stylesheet" href="secret.css">
+<link rel="stylesheet" href="hug.css">
+<link rel="stylesheet" href="coupons.css">
+<link rel="stylesheet" href="constellation.css">
+<link rel="stylesheet" href="gift.css">989
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #10070d;
+    color: #f7e8d2;
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+}
+
+/* BACKGROUND */
+
+.garden {
+    position: fixed;
+    inset: 0;
+    z-index: -3;
+
+    background:
+    linear-gradient(
+        to bottom,
+        rgba(10,5,13,.30),
+        rgba(23,5,16,.65),
+        rgba(10,4,10,.85)
+    ),
+    url("garden.jpg");
+
+    background-size: cover;
+    background-position: center;
+    transform: scale(1.04);
+    animation: gardenZoom 25s ease-in-out infinite alternate;
+}
+
+@keyframes gardenZoom {
+    from { transform: scale(1.04); }
+    to { transform: scale(1.12); }
+}
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    background: radial-gradient(
+        ellipse at center,
+        transparent 10%,
+        rgba(10,3,10,.65) 100%
+    );
+    pointer-events: none;
+}
+
+/* INTRO SCREEN */
+
+.intro {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+
+    background:
+    linear-gradient(rgba(15,4,12,.83),rgba(15,4,12,.92)),
+    url("garden.jpg") center/cover;
+
+    transition: 1.2s ease;
+}
+
+.intro.hide {
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(1.1);
+}
+
+.intro small {
+    color: #d9bd87;
+    letter-spacing: 6px;
+    font-size: 10px;
+    margin-bottom: 22px;
+}
+
+.intro h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(42px, 8vw, 82px);
+    font-weight: 400;
+    line-height: 1.1;
+    padding: 0 15px;
+}
+
+.intro h1 span {
+    color: #dfb77b;
+    font-style: italic;
+}
+
+.intro p {
+    margin-top: 22px;
+    color: #dfc9c6;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.enter-btn {
+    margin-top: 40px;
+    padding: 16px 36px;
+    background: transparent;
+    border: 1px solid #d8b77c;
+    color: #f2dfc0;
+    letter-spacing: 3px;
+    font-size: 11px;
+    cursor: pointer;
+    transition: .4s;
+}
+
+.enter-btn:hover {
+    background: #d8b77c;
+    color: #170a10;
+    box-shadow: 0 0 35px #d8b77c70;
+}
+
+/* NAVBAR */
+
+nav {
+    width: 100%;
+    padding: 25px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    color: #e5c68f;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: #f3e3d5;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-left: 24px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #e4bd80;
+}
+
+/* MUSIC */
+
+.music-btn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 100;
+    background: #29111d;
+    border: 1px solid #cba56f;
+    color: #f3d7a8;
+    padding: 13px 17px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    padding: 120px 20px 80px;
+    position: relative;
+}
+
+.hero-label {
+    font-size: 10px;
+    letter-spacing: 6px;
+    color: #e4c28b;
+    margin-bottom: 20px;
+    animation: fadeUp 2s ease;
+}
+
+.hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(55px, 9vw, 105px);
+    line-height: .95;
+    font-weight: 400;
+    text-shadow: 0 5px 40px #000;
+    animation: fadeUp 2s ease;
+}
+
+.hero h1 span {
+    display: block;
+    color: #dfb77b;
+    font-style: italic;
+}
+
+.hero-description {
+    font-size: 12px;
+    line-height: 2;
+    color: #e8d7d0;
+    margin-top: 25px;
+    letter-spacing: 2px;
+}
+
+.gold-line {
+    height: 1px;
+    width: 80px;
+    background: #d8b77c;
+    margin: 25px auto;
+}
+
+/* 3D HEART */
+
+.heart-container {
+    perspective: 1000px;
+    margin: 65px 0 35px;
+    cursor: pointer;
+}
+
+.heart {
+    position: relative;
+    width: 95px;
+    height: 95px;
+    background: linear-gradient(135deg,#ff607d,#870d38 70%);
+    transform: rotate(-45deg);
+    animation: heartbeat 2s ease-in-out infinite;
+    box-shadow:
+    0 0 30px #ed416d,
+    0 0 70px #ad174d,
+    inset -8px -8px 18px #53051e;
+}
+
+.heart::before,
+.heart::after {
+    content: "";
+    position: absolute;
+    width: 95px;
+    height: 95px;
+    border-radius: 50%;
+    background: inherit;
+}
+
+.heart::before {
+    top: -47px;
+    left: 0;
+}
+
+.heart::after {
+    left: 47px;
+    top: 0;
+}
+
+@keyframes heartbeat {
+    0%,100% {
+        transform: rotate(-45deg) scale(1);
+    }
+    50% {
+        transform: rotate(-45deg) scale(1.13);
+    }
+}
+
+.heart-text {
+    margin-top: 60px;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #e9c78e;
+}
+
+.heart-message {
+    display: none;
+    max-width: 380px;
+    margin: 20px auto 0;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 23px;
+    color: #f5dfc1;
+    animation: fadeUp 1s ease;
+}
+
+.heart-message.show {
+    display: block;
+}
+
+/* BUTTON */
+
+.main-btn {
+    margin-top: 25px;
+    padding: 16px 34px;
+    background: linear-gradient(135deg,#d8b77c,#a87942);
+    color: #1b0b12;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 3px;
+    transition: .4s;
+}
+
+.main-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 35px #d8b77c50;
+}
+
+/* INFINITY */
+
+.infinity-section {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        rgba(20,5,15,.8),
+        transparent
+    );
+}
+
+.section-label {
+    color: #d8b77c;
+    font-size: 10px;
+    letter-spacing: 5px;
+    margin-bottom: 18px;
+}
+
+.section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(38px,7vw,68px);
+    font-weight: 400;
+}
+
+.section-title span {
+    color: #e2b77f;
+    font-style: italic;
+}
+
+.infinity {
+    width: 220px;
+    max-width: 65vw;
+    margin: 30px auto;
+    filter: drop-shadow(0 0 12px #e7b66d);
+    animation: float 4s ease-in-out infinite;
+}
+
+.infinity svg {
+    width: 100%;
+    overflow: visible;
+}
+
+.infinity path {
+    fill: none;
+    stroke: #e3bd80;
+    stroke-width: 4;
+    stroke-linecap: round;
+    stroke-dasharray: 900;
+    stroke-dashoffset: 0;
+    animation: infinityGlow 4s ease-in-out infinite;
+}
+
+@keyframes infinityGlow {
+    50% {
+        filter: drop-shadow(0 0 13px #ffe0a4);
+        stroke: #fff0cf;
+    }
+}
+
+@keyframes float {
+    50% { transform: translateY(-18px); }
+}
+
+/* MEMORIES */
+
+.memories {
+    padding: 90px 7%;
+    text-align: center;
+    background: rgba(15,5,12,.65);
+}
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+    max-width: 1000px;
+    margin: 55px auto 0;
+}
+
+.photo-card {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #b58c61;
+    background: #29111d;
+    padding: 8px;
+    transition: .5s;
+}
+
+.photo-card:hover {
+    transform: translateY(-12px) rotateY(5deg);
+    box-shadow: 0 15px 40px #0009;
+}
+
+.photo-card img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    display: block;
+}
+
+.photo-card p {
+    padding: 16px 5px;
+    font-family: 'Cormorant Garamond',serif;
+    font-style: italic;
+    font-size: 21px;
+    color: #e7c895;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 70px 20px;
+    text-align: center;
+    background: rgba(8,3,9,.85);
+}
+
+footer h2 {
+    font-family: 'Cormorant Garamond',serif;
+    font-size: clamp(35px,6vw,60px);
+    font-weight: 400;
+}
+
+footer h2 span {
+    color: #d8b77c;
+    font-style: italic;
+}
+
+footer p {
+    margin-top: 20px;
+    font-size: 11px;
+    color: #cbb4ad;
+    letter-spacing: 2px;
+}
+
+/* FLOATING PARTICLES */
+
+.particle {
+    position: fixed;
+    bottom: -30px;
+    z-index: -1;
+    pointer-events: none;
+    animation: rise linear forwards;
+    opacity: .8;
+}
+
+@keyframes rise {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* BUTTERFLIES */
+
+.butterfly {
+    position: fixed;
+    z-index: 2;
+    pointer-events: none;
+    font-size: 25px;
+    filter: drop-shadow(0 0 12px #ffc1d6);
+    animation: butterflyMove 12s ease-in-out infinite alternate;
+}
+
+.butterfly.one {
+    top: 30%;
+    left: 8%;
+}
+
+.butterfly.two {
+    top: 65%;
+    right: 9%;
+    animation-delay: -5s;
+}
+
+@keyframes butterflyMove {
+    0% { transform: translate(0,0) rotate(-15deg); }
+    50% { transform: translate(35px,-45px) rotate(15deg); }
+    100% { transform: translate(-20px,25px) rotate(-10deg); }
+}
+
+/* MOBILE */
+
+@media(max-width:700px) {
+    nav {
+        padding: 20px;
+    }
+
+    nav a {
+        display: none;
+    }
+
+    .hero {
+        min-height: 100svh;
+    }
+
+    .photo-grid {
+        grid-template-columns: 1fr;
+        max-width: 370px;
+    }
+
+    .photo-card img {
+        height: 350px;
+    }
+
+    .butterfly {
+        font-size: 19px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="garden"></div>
+<div class="overlay"></div>
+
+<!-- CINEMATIC INTRO -->
+
+<div class="intro" id="intro">
+
+    <small>A LITTLE SURPRISE FOR YOU</small>
+
+    <h1>
+        Dear <span>Sanskar,</span>
+        <br>
+        Welcome to my world.
+    </h1>
+
+    <p>A WORLD THAT EXISTS JUST FOR US ♡</p>
+
+    <button class="enter-btn" onclick="enterWorld()">
+        ENTER OUR WORLD ✦
+    </button>
+
+</div>
+
+<!-- NAVIGATION -->
+
+<nav>
+    <div class="logo">∞ OUR FOREVER</div>
+
+    <div>
+        <a href="#home">HOME</a>
+        <a href="#infinity">OUR FOREVER</a>
+        <a href="#memories">MEMORIES</a>
+    </div>
+</nav>
+
+<!-- MUSIC -->
+
+<audio id="music" autoplay loop>
+    <source src="./music/music.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-btn" onclick="toggleMusic()" id="musicBtn">
+    ♫ PLAY MUSIC
+</button>
+
+<!-- BUTTERFLIES -->
+
+<div class="butterfly one">🦋</div>
+<div class="butterfly two">🦋</div>
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+    <p class="hero-label">
+        A LOVE WRITTEN IN THE STARS
+    </p>
+
+    <h1>
+        To Infinity,
+        <span>With You.</span>
+    </h1>
+
+    <div class="gold-line"></div>
+
+    <p class="hero-description">
+        Some people make life beautiful.<br>
+        You made my entire world beautiful.
+    </p>
+
+    <div class="heart-container" onclick="showHeart()">
+
+        <div class="heart"></div>
+
+        <p class="heart-text">
+            CLICK MY HEART ♡
+        </p>
+
+    </div>
+
+    <p class="heart-message" id="heartMessage">
+        Sanskar, no matter how many stars
+        fill the sky, you will always be
+        my favourite one. ♡
+    </p>
+
+    <a href="#infinity" class="main-btn">
+        DISCOVER OUR WORLD ✦
+    </a>
+
+</section>
+
+<!-- INFINITY SECTION -->
+
+<section class="infinity-section" id="infinity">
+
+    <p class="section-label">A PROMISE WITHOUT AN END</p>
+
+    <h2 class="section-title">
+        You & Me,
+        <span>Always.</span>
+    </h2>
+
+    <div class="infinity">
+
+        <svg viewBox="0 0 300 140">
+            <path d="
+            M150 70
+            C100 -10 10 0 10 70
+            C10 140 100 150 150 70
+            C200 -10 290 0 290 70
+            C290 140 200 150 150 70
+            " />
+        </svg>
+
+    </div>
+
+    <p class="hero-description">
+        Not just for a moment.<br>
+        Not just for a lifetime.<br>
+        But in every beautiful tomorrow.
+    </p>
+
+</section>
+
+<!-- MEMORIES -->
+
+<section class="memories" id="memories">
+
+    <p class="section-label">OUR LITTLE UNIVERSE</p>
+
+    <h2 class="section-title">
+        My Favourite <span>Memories.</span>
+    </h2>
+
+    <p class="hero-description">
+        Every picture holds a piece of my heart.
+    </p>
+
+    <div class="photo-grid">
+
+        <div class="photo-card">
+            <img src="./image/photo1.jpg.jpeg" alt="Our First Memory">
+            <p>Dil ki Dali pe kaliya si khilne lage jab nigahe nigaho se milne lagi...... ♡</p>
+        </div>
+
+        <div class="photo-card">
+          <img src="./image/photo2.jpg.jpeg" alt="Our Beautiful Memory">
+            <p>My favourite person ♡</p>
+        </div>
+
+        <div class="photo-card">
+        <img src="./image/photo3.jpg.jpeg" alt="Our Special Memory">
+            <p>My forever feeling ♡</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="reasons-section" id="reasons">
+    <div class="reasons-card">
+        <p class="reasons-tag">A LITTLE JAR OF LOVE</p>
+        <h2>100 Reasons I Love You</h2>
+        <p class="reasons-subtitle">
+            Every little thing about you means something to me.
+        </p>
+
+        <div class="love-jar">♡</div>
+
+        <p id="reasonText">
+            Open a little reason from my heart...
+        </p>
+
+        <button class="reason-btn" onclick="showReason()">
+            Open a Reason ♡
+        </button>
+
+        <p class="reason-count" id="reasonCount">
+            100 little reasons waiting for you
+        </p>
+    </div>
+</section>
+<!-- FINAL MESSAGE -->
+
+<footer>
+
+    <p class="section-label">AND FINALLY...</p>
+
+    <h2>
+        My Favourite<br>
+        <span>Place Is You.</span>
+    </h2>
+
+    <div class="gold-line"></div>
+
+    <p>
+        MADE WITH LOVE, JUST FOR SANSKAR
+    </p>
+
+    <p style="margin-top:35px;color:#d8b77c;font-size:25px;">
+        ∞ ♡
+    </p>
+<section class="memory-section" id="memories">
+
+    <p class="memory-tag">OUR STORY</p>
+
+    <h2>Our Memory Lane</h2>
+
+    <p class="memory-subtitle">
+        Every moment with you becomes a beautiful memory.
+    </p>
+
+    <div class="memory-timeline">
+
+        <div class="memory-item">
+            <div class="memory-dot">♡</div>
+            <div class="memory-content">
+                <span>THE BEGINNING</span>
+                <h3>Our First Meeting</h3>
+                <p>The day our beautiful story began.</p>
+                <small>25/04/2026</small>
+            </div>
+        </div>
+
+        <div class="memory-item">
+            <div class="memory-dot">♡</div>
+            <div class="memory-content">
+                <span>A SPECIAL MOMENT</span>
+                <h3>Our First Conversation</h3>
+                <p>A simple conversation that became something special.</p>
+                <small>14/06/2026</small>
+            </div>
+        </div>
+
+        <div class="memory-item">
+            <div class="memory-dot">♡</div>
+            <div class="memory-content">
+                <span>FAVOURITE MEMORY</span>
+                <h3>A Moment To Remember</h3>
+                <p>One memory I wish I could live again.</p>
+                <small>15/10/2026</small>
+            </div>
+        </div>
+
+        <div class="memory-item">
+            <div class="memory-dot">♡</div>
+            <div class="memory-content">
+                <span>FOREVER</span>
+                <h3>Our Beautiful Journey</h3>
+                <p>And this is only the beginning of our story.</p>
+                <small>More memories waiting for us...</small>
+            </div>
+        </div>
+
+    </div>
+</section>
+<section class="hug-section" id="virtual-hug">
+
+    <div class="hug-card">
+
+        <p class="hug-tag">A LITTLE WARMTH FOR YOU</p>
+
+        <h2>Sending You a Virtual Hug</h2>
+
+        <p class="hug-subtitle">
+            Even when I'm not beside you,
+            here's a little hug from my heart.
+        </p>
+
+        <div class="hug-animation" id="hugAnimation">
+            <span class="hug-emoji">🤗</span>
+            <span class="hug-heart">♡</span>
+        </div>
+
+        <button class="hug-btn" onclick="sendHug()">
+            Tap To Receive Your Hug ♡
+        </button>
+
+        <p id="hugMessage">
+            A warm hug is waiting for you...
+        </p>
+
+    </div>
+
+</section>
+
+<section class="secret-section" id="secret">
+
+    <div class="secret-card">
+
+        <div class="secret-lock">🔐</div>
+
+        <p class="secret-tag">A LITTLE SECRET FOR YOU</p>
+
+        <h2>Unlock My Heart</h2>
+
+        <p class="secret-description">
+            Some surprises are only meant for you.
+            Enter our secret password.
+        </p>
+
+        <input
+            type="password"
+            id="secretPassword"
+            placeholder="Enter secret password..."
+        >
+
+        <button onclick="unlockSecret()">
+            Unlock Surprise ♡
+        </button>
+
+        <p id="secretError"></p>
+
+        <div id="secretMessage" class="secret-message">
+            <h3>My Forever Person ♡</h3>
+            <p>
+                Sanskar, you are one of the most beautiful parts
+                of my story. No matter where life takes us,
+                I will always cherish our memories and our journey.
+                Here's to infinity and beyond. ♡
+            </p>
+        </div>
+
+    </div>
+
+</section>
+<section class="coupons-section" id="coupons">
+
+    <p class="coupons-tag">LITTLE PROMISES</p>
+    <h2>Love Coupons</h2>
+
+    <p class="coupons-subtitle">
+        Six little gifts, made with lots of love.
+    </p>
+
+    <div class="coupons-grid">
+
+        <div class="coupon-card">
+            <span>♡ 01</span>
+            <h3>Unlimited Hugs</h3>
+            <p>Redeem for one long, warm hug.</p>
+        </div>
+
+        <div class="coupon-card">
+            <span>♡ 02</span>
+            <h3>Movie Night</h3>
+            <p>One movie night, your choice.</p>
+        </div>
+
+        <div class="coupon-card">
+            <span>♡ 03</span>
+            <h3>Favourite Treat</h3>
+            <p>Your favourite treat, my treat.</p>
+        </div>
+
+        <div class="coupon-card">
+            <span>♡ 04</span>
+            <h3>Special Date</h3>
+            <p>A date planned just for you.</p>
+        </div>
+
+        <div class="coupon-card">
+            <span>♡ 05</span>
+            <h3>All My Attention</h3>
+            <p>A day full of quality time.</p>
+        </div>
+
+        <div class="coupon-card">
+            <span>♡ 06</span>
+            <h3>One Surprise</h3>
+            <p>A little surprise made with love.</p>
+        </div>
+
+    </div>
+
+</section>
+<section class="constellation-section" id="constellation">
+
+    <p class="constellation-tag">WRITTEN IN THE STARS</p>
+
+    <h2>Our Little Universe</h2>
+
+    <p class="constellation-subtitle">
+        Every star holds a little message for you.
+    </p>
+
+    <div class="star-map">
+
+        <button class="star star-one" onclick="showStarMessage(0)">✦</button>
+        <button class="star star-two" onclick="showStarMessage(1)">✧</button>
+        <button class="star star-three" onclick="showStarMessage(2)">✦</button>
+        <button class="star star-four" onclick="showStarMessage(3)">✧</button>
+        <button class="star star-five" onclick="showStarMessage(4)">✦</button>
+        <button class="star star-six" onclick="showStarMessage(5)">✧</button>
+        <button class="star star-seven" onclick="showStarMessage(6)">✦</button>
+
+        <div class="star-line line-one"></div>
+        <div class="star-line line-two"></div>
+        <div class="star-line line-three"></div>
+        <div class="star-line line-four"></div>
+        <div class="star-line line-five"></div>
+        <div class="star-line line-six"></div>
+
+    </div>
+
+    <div class="star-message-box">
+        <p id="starMessage">
+            Choose a shining star to discover a message ♡
+        </p>
+    </div>
+
+</section>
+
+<section class="gift-section" id="gift">
+    <p class="gift-tag">A FINAL LITTLE SURPRISE</p>
+    <h2>Something Special For You</h2>
+    <p class="gift-subtitle">A little gift, wrapped with all my love. ♡</p>
+
+    <div class="gift-box" id="giftBox" onclick="openGift()">
+        <div class="gift-lid"></div>
+        <div class="gift-bow">♡</div>
+        <div class="gift-body">
+            <div class="gift-ribbon"></div>
+        </div>
+    </div>
+
+    <p class="gift-hint" id="giftHint">Tap the gift to open it ♡</p>
+
+    <div class="gift-message" id="giftMessage">
+        <h3>To My Forever Person ♡</h3>
+        <p>
+            Sanskar, no gift could ever be as special as the happiness
+            you bring into my life. Thank you for being a beautiful
+            part of my story. Here's to all the memories yet to come.
+        </p>
+        <span>With love, always ♡</span>
+    </div>
+</section>
+
+</footer>
+
+<script>
+
+// ENTER WEBSITE
+
+function enterWorld() {
+
+    document.getElementById("intro")
+    .classList.add("hide");
+
+    // Start music after user clicks
+    const music = document.getElementById("music");
+
+    music.play().then(() => {
+        document.getElementById("musicBtn")
+        .innerHTML = "♫ PAUSE MUSIC";
+    }).catch(() => {
+        document.getElementById("musicBtn")
+        .innerHTML = "♫ PLAY MUSIC";
+    });
+
+}
+
+// MUSIC CONTROL
+
+function toggleMusic() {
+
+    const music = document.getElementById("music");
+    const btn = document.getElementById("musicBtn");
+
+    if (music.paused) {
+
+        music.play().then(() => {
+            btn.innerHTML = "♫ PAUSE MUSIC";
+        }).catch(() => {
+            btn.innerHTML = "♫ PLAY MUSIC";
+        });
+
+    } else {
+
+        music.pause();
+        btn.innerHTML = "♫ PLAY MUSIC";
+
+    }
+
+}
+
+// HEART MESSAGE
+
+function showHeart() {
+
+    const message =
+    document.getElementById("heartMessage");
+
+    message.classList.toggle("show");
+
+}
+
+// FLOATING PARTICLES
+
+const symbols = ["✦","♡","✧","·","✴"];
+
+function createParticle() {
+
+    const particle = document.createElement("div");
+
+    particle.className = "particle";
+
+    particle.innerHTML =
+    symbols[Math.floor(Math.random()*symbols.length)];
+
+    particle.style.left =
+    Math.random()*100 + "vw";
+
+    particle.style.color =
+    Math.random() > .5 ? "#e8c58c" : "#f2a4b8";
+
+    particle.style.fontSize =
+    (Math.random()*12+10) + "px";
+
+    const duration = Math.random()*8+8;
+
+    particle.style.animationDuration =
+    duration + "s";
+
+    document.body.appendChild(particle);
+
+    setTimeout(() => {
+        particle.remove();
+    }, duration*1000);
+
+}
+
+setInterval(createParticle,500);
+
+</script>
+<script src="reasons.js"></script>
+<script src="secret.js"></script>
+<script src="hug.js"></script>
+<script src="constellation.js"></script>
+<script src="gift.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+.reasons-section {
+    padding: 100px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(8, 8, 12, 0.65);
+    text-align: center;
+}
+
+.reasons-card {
+    width: 100%;
+    max-width: 650px;
+    padding: 55px 25px;
+    border: 1px solid #D8B77C;
+    border-radius: 25px;
+    background: linear-gradient(145deg, #240D18, #08080C);
+    box-shadow: 0 0 35px rgba(216, 183, 124, 0.15);
+}
+
+.reasons-tag {
+    color: #D8B77C;
+    letter-spacing: 5px;
+    font-size: 11px;
+}
+
+.reasons-card h2 {
+    color: #D8B77C;
+    font-family: Georgia, serif;
+    font-size: clamp(28px, 5vw, 42px);
+    margin: 20px 0;
+}
+
+.reasons-subtitle {
+    color: #e8d9c8;
+    font-size: 14px;
+}
+
+.love-jar {
+    width: 115px;
+    height: 135px;
+    margin: 35px auto;
+    border: 2px solid #D8B77C;
+    border-radius: 18px 18px 30px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #D8B77C;
+    font-size: 65px;
+    background: rgba(216, 183, 124, 0.08);
+    box-shadow: 0 0 25px rgba(216, 183, 124, 0.2);
+    animation: jarGlow 2s infinite alternate;
+}
+
+@keyframes jarGlow {
+    from { transform: translateY(0); }
+    to { transform: translateY(-8px); }
+}
+
+#reasonText {
+    color: #fff1df;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    line-height: 1.7;
+    min-height: 75px;
+    margin: 25px 0;
+}
+
+.reason-btn {
+    background: #D8B77C;
+    color: #240D18;
+    border: none;
+    border-radius: 30px;
+    padding: 14px 28px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.reason-btn:hover {
+    background: #fff0d2;
+    transform: scale(1.05);
+}
+
+.reason-count {
+    color: #c9b9a6;
+    font-size: 12px;
+    margin-top: 22px;
+}

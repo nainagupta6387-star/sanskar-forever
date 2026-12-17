@@ -1,0 +1,107 @@
+.constellation-section {
+    padding: 100px 20px;
+    background: rgba(8, 8, 12, 0.82);
+    text-align: center;
+    overflow: hidden;
+}
+
+.constellation-tag {
+    color: #D8B77C;
+    font-size: 11px;
+    letter-spacing: 5px;
+}
+
+.constellation-section h2 {
+    color: #D8B77C;
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 5vw, 45px);
+    margin: 20px 0;
+}
+
+.constellation-subtitle {
+    color: #e8d9c8;
+    margin-bottom: 35px;
+}
+
+.star-map {
+    position: relative;
+    width: min(100%, 600px);
+    height: 330px;
+    margin: 0 auto 30px;
+    border: 1px solid rgba(216,183,124,.15);
+    border-radius: 20px;
+    background: radial-gradient(ellipse at center, rgba(65,40,65,.3), rgba(8,8,12,.1));
+}
+
+.star {
+    position: absolute;
+    z-index: 2;
+    border: 0;
+    background: transparent;
+    color: #D8B77C;
+    font-size: 32px;
+    cursor: pointer;
+    text-shadow: 0 0 12px #D8B77C;
+    animation: twinkle 1.8s infinite alternate;
+}
+
+.star:hover {
+    transform: scale(1.5);
+    color: #fff0dc;
+}
+
+.star-one { top: 15%; left: 12%; }
+.star-two { top: 28%; left: 38%; animation-delay: .3s; }
+.star-three { top: 10%; right: 15%; animation-delay: .6s; }
+.star-four { top: 62%; left: 20%; animation-delay: .9s; }
+.star-five { top: 70%; left: 52%; animation-delay: 1.2s; }
+.star-six { top: 43%; right: 15%; animation-delay: .5s; }
+.star-seven { bottom: 8%; right: 10%; animation-delay: .8s; }
+
+.star-line {
+    position: absolute;
+    height: 1px;
+    background: rgba(216,183,124,.4);
+    transform-origin: left center;
+    z-index: 1;
+}
+
+.line-one { top: 22%; left: 17%; width: 160px; transform: rotate(18deg); }
+.line-two { top: 32%; left: 43%; width: 145px; transform: rotate(-22deg); }
+.line-three { top: 23%; left: 20%; width: 145px; transform: rotate(67deg); }
+.line-four { top: 67%; left: 26%; width: 190px; transform: rotate(8deg); }
+.line-five { top: 73%; left: 58%; width: 130px; transform: rotate(-45deg); }
+.line-six { top: 48%; left: 75%; width: 110px; transform: rotate(62deg); }
+
+.star-message-box {
+    max-width: 600px;
+    min-height: 70px;
+    margin: auto;
+    padding: 22px;
+    border: 1px solid rgba(216,183,124,.4);
+    border-radius: 14px;
+    background: linear-gradient(145deg,#240D18,#101015);
+    color: #fff0dc;
+    font-family: Georgia,serif;
+}
+
+@keyframes twinkle {
+    from {
+        opacity: .55;
+        text-shadow: 0 0 5px #D8B77C;
+    }
+    to {
+        opacity: 1;
+        text-shadow: 0 0 18px #D8B77C;
+    }
+}
+
+@media(max-width:500px) {
+    .star-map {
+        height: 280px;
+    }
+
+    .star {
+        font-size: 27px;
+    }
+}

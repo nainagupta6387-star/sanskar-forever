@@ -1,0 +1,146 @@
+.gift-section {
+    padding: 100px 20px;
+    text-align: center;
+    background: rgba(8, 8, 12, 0.88);
+    overflow: hidden;
+}
+
+.gift-tag {
+    color: #D8B77C;
+    font-size: 11px;
+    letter-spacing: 5px;
+}
+
+.gift-section h2 {
+    color: #D8B77C;
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 5vw, 45px);
+    margin: 20px 0;
+}
+
+.gift-subtitle {
+    color: #e8d9c8;
+    margin-bottom: 65px;
+}
+
+.gift-box {
+    position: relative;
+    width: 150px;
+    height: 130px;
+    margin: 0 auto 35px;
+    cursor: pointer;
+    transition: transform 0.4s ease;
+    filter: drop-shadow(0 0 18px rgba(216,183,124,.3));
+}
+
+.gift-box:hover {
+    transform: scale(1.08);
+}
+
+.gift-body {
+    position: absolute;
+    bottom: 0;
+    width: 150px;
+    height: 95px;
+    background: linear-gradient(135deg, #681e38, #240D18);
+    border: 2px solid #D8B77C;
+    border-radius: 5px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.4);
+}
+
+.gift-ribbon {
+    position: absolute;
+    left: 60px;
+    top: 0;
+    width: 25px;
+    height: 100%;
+    background: linear-gradient(90deg, #c49a52, #f5dfaa, #c49a52);
+}
+
+.gift-lid {
+    position: absolute;
+    z-index: 2;
+    top: 20px;
+    left: -8px;
+    width: 166px;
+    height: 28px;
+    background: linear-gradient(135deg, #8c3652, #3b1024);
+    border: 2px solid #D8B77C;
+    border-radius: 5px;
+    transform-origin: left bottom;
+    transition: transform 0.8s ease;
+}
+
+.gift-bow {
+    position: absolute;
+    z-index: 3;
+    top: -5px;
+    left: 58px;
+    color: #f5dfaa;
+    font-size: 38px;
+    transition: transform 0.8s ease;
+}
+
+.gift-box.opened .gift-lid {
+    transform: translate(-45px, -65px) rotate(-25deg);
+}
+
+.gift-box.opened .gift-bow {
+    transform: translate(25px, -65px) rotate(30deg);
+}
+
+.gift-hint {
+    color: #D8B77C;
+    font-family: Georgia, serif;
+    letter-spacing: 1px;
+}
+
+.gift-message {
+    max-width: 550px;
+    margin: 30px auto 0;
+    padding: 30px;
+    border: 1px solid rgba(216,183,124,.5);
+    border-radius: 18px;
+    background: linear-gradient(145deg, #240D18, #101015);
+    color: #fff0dc;
+    opacity: 0;
+    transform: translateY(20px);
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.8s ease;
+}
+
+.gift-message.show {
+    opacity: 1;
+    transform: translateY(0);
+    max-height: 400px;
+}
+
+.gift-message h3 {
+    color: #D8B77C;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.gift-message p {
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+.gift-message span {
+    display: block;
+    margin-top: 20px;
+    color: #D8B77C;
+    font-family: Georgia, serif;
+}
+
+@media (max-width: 500px) {
+    .gift-section {
+        padding: 75px 15px;
+    }
+
+    .gift-message {
+        padding: 22px;
+    }
+}
